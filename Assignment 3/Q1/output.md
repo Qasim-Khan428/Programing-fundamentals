@@ -1,1 +1,5 @@
-
+![Page 1](https://github.com/Qasim-Khan428/Programing-fundamentals/blob/cd86a39a1680bf7c9961f54c224c44b4431fc918/Assignment%203/images/Q1/Scanned_20261207-0030-01.jpg)
+![Page 2](https://github.com/Qasim-Khan428/Programing-fundamentals/blob/cd86a39a1680bf7c9961f54c224c44b4431fc918/Assignment%203/images/Q1/Scanned_20261207-0030-02.jpg)
+![Page 3](https://github.com/Qasim-Khan428/Programing-fundamentals/blob/cd86a39a1680bf7c9961f54c224c44b4431fc918/Assignment%203/images/Q1/Scanned_20261207-0030-03.jpg)
+![Page 4](https://github.com/Qasim-Khan428/Programing-fundamentals/blob/b4ea140302983a59a80d1c664d7c3ece87b9ac3a/Assignment%203/images/Q1/Q1%20assignment%203%20output%201.png)
+![Page 5](https://github.com/Qasim-Khan428/Programing-fundamentals/blob/b4ea140302983a59a80d1c664d7c3ece87b9ac3a/Assignment%203/images/Q1/Q1%20assignment%203%20output%202.png)
